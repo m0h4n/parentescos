@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+TC:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@font-face {
+  font-family: "Blair-Caps";
+  src: url("assets/fonts/BlairCaps-GvJD.ttf")
+    format("truetype");
+}
+
+/* Este es mi código de estilo para el body de todas las página */
+
+body {
+  margin: 0;
+/*     padding: 20px; */
+  /*   background-color: lightblue; */
+  background-image: url("assets/images/nébula.png");
+}
+
+h1 {
+  /*   background: rgb(63,94,251); */
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 100%
+  );
+  /*   margin-top: 10px; */
+  /*   margin-left: 10%; */
+  /*   margin-right: 10%; */
+  /*   margin-bottom: 10px; */
+  margin-top: 0px;
+  margin-bottom: 0px;
+  height: 100%;
+  width: auto;
+  position: relative;
+  border-style: solid;
+  border-width: 1px;
+  /*   font-family: "Montserrat", sans-serif; */
+  font-family: "Blair-Caps", sans-serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor-principal {
+/*   margin-top: 20px; */
+  padding: 20px;
+  width: auto; /*auto y/o 100% */
+  height: auto;
+  position: relative;
+  /*     flex-wrap: wrap; */
+  display: flex;
+  /*     justify-content: space-between;  */
+  background-color: lightblue;
+  font-family: "Montserrat", serif;
+  /* font-family: "Blair-Caps", serif; */
+  /*   object-fit: cover; */
+}
+
+#contenedor-izquierdo {
+  background-color: lightyellow;
+  /*   width: calc (100%/2); */
+  width: 50%;
+  /*   height: 50%; */
+  position: relative;
+  margin: 10px;
+  /*   margin-right: 10px; */
+  /*   margin-left: 10px; */
+  /*   margin:auto;  */
+  /*   display: inline-block; */
+  text-align: center;
+  font-weight: bold;
+}
+
+#contenedor-derecho {
+  background-color: red;
+  /*   width: calc (100%/2); */
+  width: 50%;
+  /*   height: 50%; */
+  position: relative;
+  margin: 10px;
+  /*   margin-right: 10px; */
+  /*   margin-left: 10px; */
+  /*    margin: auto; */
+  /*   display: inline-block; */
+  text-align: center;
+  font-weight: bold;
+}
+
+
+
+/* 
+#contenedor-derecho img{
+  width: 100%;
+  margin: 10px; 
+} */
